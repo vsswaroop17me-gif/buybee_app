@@ -1,2 +1,13 @@
-# buybee_app
-Local shopping app MVP
+name: buybee_app
+description: Local shopping app MVP
+publish_to: "none"
+
+environment:
+  sdk: ">=2.18.0, <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
